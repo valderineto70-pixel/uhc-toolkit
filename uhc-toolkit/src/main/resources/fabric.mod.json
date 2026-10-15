@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "uhctoolkit",
+  "version": "1.0.0",
+  "name": "UHC Toolkit",
+  "description": "Sprint toggle, overlay de UHC e indicador visual de crit.",
+  "authors": ["voce"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.uhctoolkit.UhcToolkitClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.21.x",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
